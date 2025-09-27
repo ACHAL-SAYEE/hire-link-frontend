@@ -1,0 +1,107 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #00bfff;
+  color: white;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.logout-btn {
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.welcome {
+  margin-bottom: 20px;
+  /* border: solid red 2px; */
+  text-align: center;
+}
+
+.dashboard-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+   justify-content: center;
+   /* border: solid red 2px; */
+}
+
+.card {
+  background: #f8f8f8;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1 1 200px;
+  text-align: center;
+    /* border: solid red 2px; */
+     box-shadow: 3px 3px 10px 5px #888888;
+max-width: 300px;
+
+}
+.card2 {
+  background: #f8f8f8;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1 1 200px;
+    /* border: solid red 2px; */
+     box-shadow: 3px 3px 10px 5px #888888;
+min-width: 300px;
+position: relative;
+
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #00bfff;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.btn:hover{
+    background-color: #2f62ba;
+}
+.jobs-list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.jobs-list h2 {
+    margin-bottom: 20px;
+}
+.dashboard-cards{
+display: flex;
+flex-wrap: wrap;
+}
+.apply-btn{
+    position: absolute;
+    right: 10px;
+    background-color: #08cf26;
+    color: white;
+    padding: 5px 10px;
+    border:none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.apply-btn:not(.applied):hover {
+    background-color: #07e66f;
+}
+
+
+.applied{
+    background-color: #c5c9c7;
+    color:black;
+    cursor:not-allowed
+}

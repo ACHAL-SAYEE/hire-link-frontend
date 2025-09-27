@@ -1,0 +1,13 @@
+
+.bx {
+    margin-top:20px;padding:5px;background-color:#1877f2;
+    border:none;
+    width: 60px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.bx:hover{
+    background-color: rgb(0, 21, 255);
+
+}
